@@ -1,0 +1,13 @@
+﻿model_checkpoint: weights/surrogate/5BUCN.pt
+conditional_ged_dir: weights/conditional_ged
+candidate_csv: data/external/surrogate_candidates.csv
+output_csv: outputs/reliability/conditional_pfail.csv
+failure_threshold: 1.0
+keep_ratio: 0.1
+levels: 5
+n_sim: 1000
+error_sign: 1
+fold: fold_1
+slope_column: slope
+yhat_column: y_hat
+weight_column:
