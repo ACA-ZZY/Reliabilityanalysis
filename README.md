@@ -150,6 +150,5 @@ configs/surrogate_sus.yaml     Conditional failure-probability correction config
 ```
 
 ## Datasets
-https://zenodo.org/records/21181909?preview=1. <img width="468" height="22" alt="image" src="https://github.com/user-attachments/assets/c0463fcb-b071-4d52-96c5-ed5d300c2528" />
-
+https://zenodo.org/records/21181909?preview=1.
 
