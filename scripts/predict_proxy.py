@@ -5,14 +5,11 @@ import sys
 from pathlib import Path
 
 import numpy as np
-import torch
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "src"
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
-
-from random_field_analysis.models.checkpoints import load_checkpoint
 
 
 def _normalize_input(path: Path) -> np.ndarray:
@@ -47,6 +44,9 @@ def main() -> None:
     if not out_dir.is_absolute():
         out_dir = root / out_dir
     out_dir.mkdir(parents=True, exist_ok=True)
+
+    import torch
+    from random_field_analysis.models.checkpoints import load_checkpoint
 
     model = load_checkpoint(ckpt, device=args.device, trust_legacy_pickle=args.legacy_pickle)
     model.eval()

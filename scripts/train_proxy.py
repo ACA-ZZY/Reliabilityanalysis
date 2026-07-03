@@ -11,8 +11,6 @@ SRC = ROOT / "src"
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 
-from random_field_analysis.training.kfold import TrainConfig, run_kfold_training
-
 
 def _path(root: Path, value):
     if value in (None, ""):
@@ -29,6 +27,8 @@ def main() -> None:
     root = ROOT
     with (root / args.config).open("r", encoding="utf-8") as handle:
         raw = yaml.safe_load(handle)
+
+    from random_field_analysis.training.kfold import TrainConfig, run_kfold_training
 
     config = TrainConfig(
         data_root=_path(root, raw["data_root"]),

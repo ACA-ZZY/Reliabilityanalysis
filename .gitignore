@@ -30,6 +30,5 @@ data/external/
 *.npy
 *.npz
 *.xlsx
-!source_data/**/*.xlsx
 !weights/**/*.pt
 !weights/**/*.txt
