@@ -1,9 +1,5 @@
 # Random Field Analysis
 
-Code release for the manuscript:
-
-**Learning Rare Failures: Closed-Loop Surrogate Refinement for Low-Probability Landslide Reliability**
-
 Random Field Analysis implements the computational components used for surrogate-assisted slope reliability analysis under spatially variable geomaterial properties. The release contains the 3D surrogate architecture, checkpoint utilities, sliding-body reconstruction, dual-conditional GED calibration, command-line scripts, pretrained surrogate weights, and fitted conditional-probability parameters.
 
 ## Scientific Workflow
