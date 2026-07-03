@@ -149,6 +149,7 @@ configs/conditional_ged.yaml   GED fitting configuration
 configs/surrogate_sus.yaml     Conditional failure-probability correction configuration
 ```
 
-## Citation
+## Datasets
+https://zenodo.org/records/21181909?preview=1. <img width="468" height="22" alt="image" src="https://github.com/user-attachments/assets/c0463fcb-b071-4d52-96c5-ed5d300c2528" />
 
-Please cite the associated manuscript and this software release when using this code. Software citation metadata are available in `CITATION.cff`.
+
